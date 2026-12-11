@@ -3,7 +3,7 @@ import type Fuse from 'fuse.js'
 import type { App, } from 'obsidian'
 import { ArrayFuzzySearch } from "./fuzzySearch"
 import { getFonts } from 'font-list'
-import FontSuggestion from "src/ui/svelteComponents/fontSuggestion.svelte";
+import FontSuggestion from "../../src/ui/svelteComponents/fontSuggestion.svelte";
 
 export default class fontSuggester extends PopoverTextInputSuggester<Fuse.FuseResult<string>>{
     private fontList: string[]

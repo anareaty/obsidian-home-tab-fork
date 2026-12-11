@@ -2,13 +2,13 @@ import type Fuse from 'fuse.js'
 import { normalizePath, Platform, TAbstractFile, TFile, View, type App } from 'obsidian'
 import { DEFAULT_FUSE_OPTIONS, FileFuzzySearch, type SearchFile } from './fuzzySearch'
 import type HomeTab from '../main'
-import type HomeTabSearchBar from "src/homeTabSearchbar"
-import { generateSearchFile,  getParentFolderFromPath,  getSearchFiles, getUnresolvedMarkdownFiles } from 'src/utils/getFilesUtils'
+import type HomeTabSearchBar from "../../src/homeTabSearchbar"
+import { generateSearchFile,  getParentFolderFromPath,  getSearchFiles, getUnresolvedMarkdownFiles } from '../../src/utils/getFilesUtils'
 import { TextInputSuggester } from './suggester'
-import { generateHotkeySuggestion } from 'src/utils/htmlUtils'
-import { isValidExtension, type FileExtension, type FileType } from 'src/utils/getFileTypeUtils'
+import { generateHotkeySuggestion } from '../../src/utils/htmlUtils'
+import { isValidExtension, type FileExtension, type FileType } from '../../src/utils/getFileTypeUtils'
 import { get } from 'svelte/store'
-import HomeTabFileSuggestion from 'src/ui/svelteComponents/homeTabFileSuggestion.svelte'
+import HomeTabFileSuggestion from '../../src/ui/svelteComponents/homeTabFileSuggestion.svelte'
 
 declare module 'obsidian'{
     interface MetadataCache{
@@ -171,7 +171,7 @@ export default class HomeTabFileSuggester extends TextInputSuggester<Fuse.FuseRe
         const nameToDisplay = this.fuzzySearch.getBestMatch(suggestion, this.inputEl.value)
         let filePath: string | undefined = undefined
         if(this.plugin.settings.showPath){
-            filePath = suggestion.item.file ? suggestion.item.file.parent.name : getParentFolderFromPath(suggestion.item.path) // Parent folder
+            filePath = suggestion.item.file ? suggestion.item.file.parent?.name : getParentFolderFromPath(suggestion.item.path) // Parent folder
         }
         
         return {

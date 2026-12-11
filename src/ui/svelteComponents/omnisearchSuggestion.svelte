@@ -2,7 +2,7 @@
 	import { File, FolderOpen } from "lucide-svelte";
 	import type { ResultNoteApi } from "src/suggester/omnisearchSuggester";
 	import type { TextInputSuggester } from "src/suggester/suggester";
-	import { getExtensionFromFilename } from "src/utils/getFileTypeUtils";
+	import { getExtensionFromFilename } from "../../utils/getFileTypeUtils";
 	import Suggestion from "./suggestion.svelte";
 
     export let index: number

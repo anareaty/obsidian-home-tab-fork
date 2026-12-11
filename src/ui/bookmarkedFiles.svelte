@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { App, Menu, Notice, TFile, View } from "obsidian";
-	import type { HomeTabSettings } from "src/settings";
-	import { IconSelectionModal } from "src/iconSelectionModal";
+	import type { HomeTabSettings } from "../settings";
+	import { IconSelectionModal } from "../iconSelectionModal";
 	import FileDisplayItem from "./svelteComponents/fileDisplayItem.svelte";
-	import type { bookmarkedFile, bookmarkedFilesManager } from "src/bookmarkedFiles";
+	import type { bookmarkedFile, bookmarkedFilesManager } from "../bookmarkedFiles";
 
     export let view: View
     export let bookmarkedFiles: bookmarkedFile[]

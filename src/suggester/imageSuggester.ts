@@ -2,7 +2,7 @@ import { PopoverTextInputSuggester, type suggesterViewOptions } from "./suggeste
 import type Fuse from "fuse.js";
 import type { App, TFile } from "obsidian";
 import { DEFAULT_FUSE_OPTIONS, ImageFileFuzzySearch } from "./fuzzySearch";
-import FileSuggestion from "src/ui/svelteComponents/fileSuggestion.svelte";
+import FileSuggestion from "../../src/ui/svelteComponents/fileSuggestion.svelte";
 
 export default class ImageFileSuggester extends PopoverTextInputSuggester<Fuse.FuseResult<TFile>>{
     private fuzzySearch: ImageFileFuzzySearch

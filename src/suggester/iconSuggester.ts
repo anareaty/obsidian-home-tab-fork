@@ -3,7 +3,7 @@ import type Fuse from 'fuse.js'
 import type { App, } from 'obsidian'
 import { ArrayFuzzySearch } from "./fuzzySearch"
 import { lucideIcons } from "../utils/lucideIcons"
-import IconSuggestion from "src/ui/svelteComponents/iconSuggestion.svelte"
+import IconSuggestion from "../../src/ui/svelteComponents/iconSuggestion.svelte"
 
 
 export default class iconSuggester extends PopoverTextInputSuggester<Fuse.FuseResult<string>>{

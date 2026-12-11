@@ -17,6 +17,7 @@
 <div class="{suggestionItemClass ?? 'suggestion-item mod-complex'}" 
     class:is-selected="{selectedItemIndex === index}"
     on:mousemove="{() => suggester.setSelectedItemIndex(index)}"
+    on:keypress="{() => suggester.setSelectedItemIndex(index)}"
     on:click="{() => textInputSuggester.useSelectedItem(suggester.getSelectedItem())}"
     on:auxclick="{(e) => {if(e.button === 1){textInputSuggester.useSelectedItem(suggester.getSelectedItem(), true)}}}">
     <div class="{suggestionContentClass ?? 'suggestion-content'}">

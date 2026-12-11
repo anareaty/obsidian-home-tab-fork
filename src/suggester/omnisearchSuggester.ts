@@ -1,11 +1,11 @@
 import { Platform, TFile, View, type App } from 'obsidian'
 import type HomeTab from '../main'
-import type HomeTabSearchBar from "src/homeTabSearchbar"
+import type HomeTabSearchBar from "../../src/homeTabSearchbar"
 import { TextInputSuggester } from './suggester'
-import { generateHotkeySuggestion } from 'src/utils/htmlUtils'
+import { generateHotkeySuggestion } from '../../src/utils/htmlUtils'
 import { get } from 'svelte/store'
-import OmnisearchSuggestion from 'src/ui/svelteComponents/omnisearchSuggestion.svelte'
-import { concatenateStringsToRegex, escapeStringForRegExp } from 'src/utils/regexUtils'
+import OmnisearchSuggestion from '../../src/ui/svelteComponents/omnisearchSuggestion.svelte'
+import { concatenateStringsToRegex, escapeStringForRegExp } from '../../src/utils/regexUtils'
 
 export type OmnisearchApi = {
     // Returns a promise that will contain the same results as the Vault modal

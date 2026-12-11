@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Platform } from "obsidian";
-	import { filterKeys, type FilterKey, type SearchBarFilterType } from "src/homeTabSearchbar";
-    import type HomeTabSearchBar from "src/homeTabSearchbar";
+	import { filterKeys, type FilterKey, type SearchBarFilterType } from "../homeTabSearchbar";
+    import type HomeTabSearchBar from "../homeTabSearchbar";
     
     export let HomeTabSearchBar: HomeTabSearchBar
     export let embedded: boolean = false

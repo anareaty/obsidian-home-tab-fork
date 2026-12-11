@@ -1,5 +1,5 @@
 import { MarkdownView, Plugin, WorkspaceLeaf } from 'obsidian';
-import { EmbeddedHomeTab, HomeTabView, VIEW_TYPE } from 'src/homeView';
+import { EmbeddedHomeTab, HomeTabView, VIEW_TYPE } from '../src/homeView';
 import { HomeTabSettingTab, DEFAULT_SETTINGS, type HomeTabSettings } from './settings'
 import { pluginSettingsStore, bookmarkedFiles } from './store'
 import { RecentFileManager } from './recentFiles';
@@ -19,9 +19,9 @@ declare module 'obsidian'{
 		}
 	}
 	interface Plugins{
-		getPlugin: (id: string) => Plugin_2
+		getPlugin: (id: string) => Plugin
 	}
-	interface BookmarksPlugin extends Plugin_2{
+	interface BookmarksPlugin extends Plugin{
 		instance: {
 			items: BookmarkItem[]
 			getBookmarks: () => BookmarkItem[]

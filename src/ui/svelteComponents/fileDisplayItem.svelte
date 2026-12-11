@@ -1,10 +1,10 @@
 <script lang="ts">
     import { File, FilePieChart, FileText, FileAudio, FileImage, FileVideo, X as DeleteIcon, MoreHorizontal} from 'lucide-svelte'
     import { type TFile, Keymap, type PaneType, App, Menu, getIcon } from 'obsidian';
-    import { getFileTypeFromExtension } from 'src/utils/getFileTypeUtils';
-	import type { HomeTabSettings } from 'src/settings';
+    import { getFileTypeFromExtension } from '../../utils/getFileTypeUtils';
+	import type { HomeTabSettings } from '../../settings';
 	import { createEventDispatcher } from 'svelte';
-	import type { LucideIcon } from 'src/utils/lucideIcons';
+	import type { LucideIcon } from '../../utils/lucideIcons';
 
     export let app: App
     export let file: TFile
@@ -39,7 +39,14 @@
         on:click={(e) => {
             contextualMenu.showAtMouseEvent(e)
             dispatch('itemMenu', {file: file})
-            }}>
+            }}
+         
+        on:keypress={(e) => {
+            contextualMenu.showAtMouseEvent(e)
+            dispatch('itemMenu', {file: file})
+            }}
+            
+            >
         <MoreHorizontal strokeWidth={1} width={24} height={24} class='svg-icon lucide-x'/>
     </div>
 

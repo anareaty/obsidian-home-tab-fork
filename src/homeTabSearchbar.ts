@@ -1,7 +1,7 @@
 import { Notice, type App, type View } from "obsidian";
 import type HomeTab from "./main";
 import { writable, type Writable, get } from "svelte/store";
-import HomeTabFileSuggester from "src/suggester/homeTabSuggester";
+import HomeTabFileSuggester from "../src/suggester/homeTabSuggester";
 import OmnisearchSuggester from "./suggester/omnisearchSuggester";
 import SurfingSuggester from "./suggester/surfingSuggester";
 import { fileTypes, type FileExtension, type FileType, fileExtensions } from "./utils/getFileTypeUtils";
